@@ -7,7 +7,7 @@
             "build_dir": "Vulkan-Headers/build",
             "install_dir": "Vulkan-Headers/build/install",
             "cmake_options": [],
-            "commit": "v1.4.368"
+            "commit": "v1.4.370"
         },
         {
             "name": "Vulkan-Utility-Libraries",
@@ -15,7 +15,7 @@
             "sub_dir": "Vulkan-Utility-Libraries",
             "build_dir": "Vulkan-Utility-Libraries/build",
             "install_dir": "Vulkan-Utility-Libraries/build/install",
-            "commit": "v1.4.368",
+            "commit": "v1.4.370",
             "deps": [
                 {
                     "var_name": "VULKAN_HEADERS_INSTALL_DIR",
@@ -29,7 +29,7 @@
             "sub_dir": "glslang",
             "build_dir": "glslang/build",
             "install_dir": "glslang/build/install",
-            "commit": "e1b562a8bed273a02f30b59b66a5d499793cede5",
+            "commit": "d1af4663be4afac702c852479b233a93272165b9",
             "cmake_options": [
                 "-DENABLE_OPT=OFF"
             ],
@@ -43,7 +43,7 @@
             "sub_dir": "SPIRV-Headers",
             "build_dir": "SPIRV-Headers/build",
             "install_dir": "SPIRV-Headers/build/install",
-            "commit": "496543121ce6419f23d6fa5d7194ba66c36212d2",
+            "commit": "fb1379425b16e58dcbdda7be0f8604a7f5cdce78",
             "optional": [
                 "tests"
             ]
@@ -60,7 +60,7 @@
                 "-DSPIRV_SKIP_TESTS=ON",
                 "-DSPIRV_SKIP_EXECUTABLES=ON"
             ],
-            "commit": "ef96ed763b43b59b33b31b362f09a02b729fa1c9",
+            "commit": "340b4c41f92610d914abbf3754ba2354856a580f",
             "optional": [
                 "tests"
             ]
@@ -90,7 +90,7 @@
             "cmake_options": [
                 "-DVOLK_INSTALL=ON"
             ],
-            "commit": "54fc0d7a72887cbfc5b030d26897b2b40ac53fb8",
+            "commit": "14a0f437cd0991f7615044b0664d2fc297e95363",
             "optional": [
                 "tests"
             ],
